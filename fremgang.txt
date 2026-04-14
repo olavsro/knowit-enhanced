@@ -1,0 +1,16 @@
+finn beste prompt for å starte.
+
+lag en roadmap med alt som må gjøres for å gjennomføre det som trengs. og bruk roadmappen som en beskrivelse til ai hva de skal gjøre og be de bruke changelog og redigere roadmap når de er ferdig
+
+om det går underveis del roadmappene i 2 og åpne 2 branches. fetch hver sin branch og jobb med hver sin branch med claude max. 
+
+merge branch
+
+åpne en rekke agenter og begynn på roadmappen og gå igjennom til det er ferdig.
+
+deretter puk spesifiserte prompts til å se etter optimaliseringer og sikkerhet og lag nye roadmaps utifra det.
+
+del roadmap i 2 igjen og del i 2 branches. gjør på nytt og på nytt.
+
+
+
